@@ -12,19 +12,6 @@ If you are interested in presenting at the seminar, please contact us at <a href
 ## Upcoming Seminars
 
 
-
-
-
-
-#### Thursday, November 19, 2026 (11h-12h) (SGS)
-
-- **Andreas Habring:** A Reverse Transport Inequality for Underdamped Langevin and Applications to Annealing
-  <details>
-    <summary>Abstract</summary>
-      In recent years there has been significant development in research on underdamped Langevin dynamics for sampling from Gibbs probability distributions of the form $e^{-U(x)}$ with potential $U(x)$. The reason for this is that underdamped Langevin is an acceleration of conventional overdamped Langevin, akin to Nesterov acceleration in comparison to gradient descent. In the first part of this talk we present a new reverse transport inequality for underdamped Langevin with non-convex potentials. That is, we prove exponential convergence in the Kullback-Leibler divergence starting from singular initializations. Building on the same techniques, in the second part of the talk we analyze convergence of annealed underdamped Langevin sampling, i.e., applying underdamped dynamics to a temporarily varying target which moves from a simple initialization to a complex distribution of interest akin to diffusion models. Finally we show preliminary numerical results confirming significantly increased performance in comparison to annealing with overdamped Langevin dynamics.
-  </details>
-
-
 #### Thursday, December 3, 2026 (11h-12h) (SGS)
 
 - **Théo Lacombe:** Learning Monge Maps with Constrained Drifting Models
@@ -35,11 +22,39 @@ If you are interested in presenting at the seminar, please contact us at <a href
       Joint works with T. Dumont and F.-X. Vialard.
   </details>
 
+
+#### Tuesday, January 12, 2027 (11h-12h) (SGS)
+
+- **Youssef Mroueh:** TBA
+  <details>
+    <summary>Abstract</summary>
+      TBA
+  </details>
+
+
+
+#### Tuesday, February 23, 2027 (11h-12h) (SGS)
+
+- **Batiste Le Bars:** TBA
+  <details>
+    <summary>Abstract</summary>
+      TBA
+  </details>
+
+
 ---
   
   
 ## Past Seminars
 
+
+#### Thursday, November 19, 2026 (11h-12h) (SGS)
+
+- **Andreas Habring:** A Reverse Transport Inequality for Underdamped Langevin and Applications to Annealing
+  <details>
+    <summary>Abstract</summary>
+      In recent years there has been significant development in research on underdamped Langevin dynamics for sampling from Gibbs probability distributions of the form $e^{-U(x)}$ with potential $U(x)$. The reason for this is that underdamped Langevin is an acceleration of conventional overdamped Langevin, akin to Nesterov acceleration in comparison to gradient descent. In the first part of this talk we present a new reverse transport inequality for underdamped Langevin with non-convex potentials. That is, we prove exponential convergence in the Kullback-Leibler divergence starting from singular initializations. Building on the same techniques, in the second part of the talk we analyze convergence of annealed underdamped Langevin sampling, i.e., applying underdamped dynamics to a temporarily varying target which moves from a simple initialization to a complex distribution of interest akin to diffusion models. Finally we show preliminary numerical results confirming significantly increased performance in comparison to annealing with overdamped Langevin dynamics.
+  </details>
 
 
 #### Thursday, November 12, 2026 (11h-12h) (SGS)
