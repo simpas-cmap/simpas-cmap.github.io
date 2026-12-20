@@ -22,6 +22,15 @@ If you are interested in presenting at the seminar, please contact us at <a href
   </details>
 
 
+#### Monday, January 25, 2027 (11h-12h) (SGS)
+
+- **Julien Boussard:** TBA
+  <details>
+    <summary>Abstract</summary>
+      TBA
+  </details>
+
+
 
 #### Tuesday, February 23, 2027 (11h-12h) (SGS)
 
