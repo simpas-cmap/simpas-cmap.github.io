@@ -31,7 +31,6 @@ nav_order: 2
 ### Post-doc
 
 - Charlie Sire (Garnier)
-- Manu Upadhyaya (Dieuleveut)
 - Thibaut Germain (Flamary, Lounici)
 - Edgar Jaber (Garnier)
 
@@ -123,6 +122,7 @@ nav_order: 2
 - Antonio  Ocello (2023, 2025, postdoc)
 - Paul Mangold (2023, 2025, postdoc)
 - Deepika Singh (2024, 2026, postdoc)
+- Manu Upadhyaya (2026, 2026, postdoc)
 - Gabriel Victorino-cardoso (supervision by Moulines)
 - Maksim Kaledin (supervision by Moulines, A. Naumov, D. Belomestny)
 - Thomas Mesnard (supervision by Moulines, R. Munos)
